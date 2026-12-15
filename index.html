@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Soban, Software Engineering student at UET Taxila. Projects, certificates, experience and contact.">
+  <title>Soban | Software Engineering Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">soban<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="links" id="links">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Switch light or dark theme">Light</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="hero-small">Software Engineering Student, UET Taxila</p>
+        <h1 class="hero-name" aria-label="Soban">
+          <span class="letter">S</span><span class="letter">o</span><span class="letter">b</span><span class="letter">a</span><span class="letter">n</span>
+        </h1>
+        <p class="hero-line">I <span id="typed" class="typed"></span><span class="caret"></span></p>
+        <p class="hero-desc">I work with databases, operating systems and software design, and I'm now exploring cybersecurity and AI.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View projects</a>
+          <a href="#contact" class="btn btn-ghost">Contact me</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong data-count="4">0</strong><span>Semesters done</span></div>
+          <div class="stat"><strong data-count="4">0</strong><span>Languages used</span></div>
+          <div class="stat"><strong data-count="2">0</strong><span>Cisco certificates</span></div>
+        </div>
+      </div>
+
+      <!-- Profile picture: save your photo as profile.png in this folder -->
+      <div class="avatar">
+        <div class="avatar-frame">
+          <div class="avatar-placeholder">
+            <span>S</span>
+            <small>Add your photo as<br>profile.png</small>
+          </div>
+          <img src="profile.png" alt="Portrait of Soban" onerror="this.remove()">
+        </div>
+        <div class="avatar-badge">Open to opportunities</div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <h2 class="title">About me</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm a Software Engineering student at UET Taxila, Pakistan. My coursework covers databases, operating systems, software design and architecture, and the labs that go with them.</p>
+          <p>I like building small, complete systems more than reading about big ones. Cybersecurity and AI are the two areas I'm exploring next.</p>
+        </div>
+        <div class="skill-card reveal">
+          <h3>Skills</h3>
+          <div class="chips">
+            <span>Python</span><span>C</span><span>C++</span><span>Java</span>
+            <span>SQL</span><span>Oracle</span><span>MySQL</span><span>HTML</span>
+            <span>CSS</span><span>JavaScript</span><span>UML</span><span>Git</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <h2 class="title">Projects</h2>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="app">Apps</button>
+        <button class="filter" data-filter="research">Research</button>
+        <button class="filter" data-filter="formal">Formal methods</button>
+      </div>
+      <div class="grid" id="projectGrid">
+        <article class="card project reveal" data-cat="app">
+          <div class="thumb">
+            <div class="thumb-placeholder"><span>Offline Password Manager</span><small>Add project-1.png</small></div>
+            <img src="project-1.png" alt="Offline Password Manager preview" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="body">
+            <span class="tag">App</span>
+            <h3>Offline Password Manager</h3>
+            <p>A desktop password manager with a master password, a password generator and a standalone executable. Everything stays on your machine.</p>
+            <div class="chips small"><span>Python</span><span>CustomTkinter</span></div>
+            <a class="card-link" href="https://github.com/m-soban-m" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </article>
+        <article class="card project reveal" data-cat="formal">
+          <div class="thumb">
+            <div class="thumb-placeholder"><span>WarehouseRobots</span><small>Add project-2.png</small></div>
+            <img src="project-2.png" alt="WarehouseRobots preview" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="body">
+            <span class="tag">Formal methods</span>
+            <h3>WarehouseRobots</h3>
+            <p>A B-method machine for warehouse robots, built with a classmate. Proved in Atelier B, then animated and checked in ProB.</p>
+            <div class="chips small"><span>B-method</span><span>Atelier B</span><span>ProB</span></div>
+            <a class="card-link" href="https://github.com/m-soban-m" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </article>
+        <article class="card project reveal" data-cat="research">
+          <div class="thumb">
+            <div class="thumb-placeholder"><span>Detecting Hallucinations in LLM Code</span><small>Add project-3.png</small></div>
+            <img src="project-3.png" alt="Detecting Hallucinations in LLM Code preview" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="body">
+            <span class="tag">Research</span>
+            <h3>Detecting Hallucinations in LLM Code</h3>
+            <p>An introductory research presentation on spotting hallucinations in code written by language models, using sampling and consensus.</p>
+            <div class="chips small"><span>LLMs</span><span>Code generation</span></div>
+            <a class="card-link" href="https://github.com/m-soban-m" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+        </article>
+        <article class="card project blank reveal" data-cat="more">
+          <div class="thumb">
+            <div class="thumb-placeholder"><span>Project name</span><small>Add project-4.png</small></div>
+            <img src="project-4.png" alt="Project name preview" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="body">
+            <span class="tag">Category</span>
+            <h3>Project title</h3>
+            <p>Write one or two lines about what this project does and what you built.</p>
+            <div class="chips small"><span>Tech</span><span>Tech</span></div>
+            <a class="card-link" href="#">View on GitHub</a>
+          </div>
+        </article>
+        <article class="card project blank reveal" data-cat="more">
+          <div class="thumb">
+            <div class="thumb-placeholder"><span>Project name</span><small>Add project-5.png</small></div>
+            <img src="project-5.png" alt="Project name preview" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="body">
+            <span class="tag">Category</span>
+            <h3>Project title</h3>
+            <p>Write one or two lines about what this project does and what you built.</p>
+            <div class="chips small"><span>Tech</span><span>Tech</span></div>
+            <a class="card-link" href="#">View on GitHub</a>
+          </div>
+        </article>
+        <article class="card project blank reveal" data-cat="more">
+          <div class="thumb">
+            <div class="thumb-placeholder"><span>Project name</span><small>Add project-6.png</small></div>
+            <img src="project-6.png" alt="Project name preview" loading="lazy" onerror="this.remove()">
+          </div>
+          <div class="body">
+            <span class="tag">Category</span>
+            <h3>Project title</h3>
+            <p>Write one or two lines about what this project does and what you built.</p>
+            <div class="chips small"><span>Tech</span><span>Tech</span></div>
+            <a class="card-link" href="#">View on GitHub</a>
+          </div>
+        </article>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="certificates">
+      <h2 class="title">Certificates</h2>
+      <div class="grid two">
+        <article class="card cert reveal">
+          <a href="Introduction_to_Cybersecurity_certificate_msobanm99-gmail-com_4c00b957-c380-41e2-b01b-bfbf587313a2.pdf" target="_blank" rel="noopener" class="cert-img">
+            <img src="introduction-to-cybersecurity.png" alt="Introduction to Cybersecurity certificate preview" loading="lazy">
+          </a>
+          <h3>Introduction to Cybersecurity</h3>
+          <p>Cisco Networking Academy, 2026</p>
+          <a class="card-link" href="https://www.credly.com/badges/5d9c331a-91a5-4cf8-acf0-0cf4dd5b61cc/public_url" target="_blank" rel="noopener">Verify on Credly</a>
+        </article>
+        <article class="card cert reveal">
+          <a href="Networking_Basics_certificate_msobanm99-gmail-com_61acfc2e-ff8b-47a4-920e-70d44e490a87.pdf" target="_blank" rel="noopener" class="cert-img">
+            <img src="networking-basics.png" alt="Networking Basics certificate preview" loading="lazy">
+          </a>
+          <h3>Networking Basics</h3>
+          <p>Cisco Networking Academy, 2026</p>
+          <a class="card-link" href="https://www.credly.com/badges/2f469ec0-4233-4759-b686-087549d97ab7/public_url" target="_blank" rel="noopener">Verify on Credly</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <h2 class="title">Experience</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="date">Oct 2026</span>
+          <h3>NaSCon'26 Engineering Gameshow</h3>
+          <p>Took part in the engineering quiz and activities at NaSCon'26, UET Taxila.</p>
+        </li>
+        <li class="reveal">
+          <span class="date">2026</span>
+          <h3>Intro research presentation</h3>
+          <p>Presented a paper on hallucination detection in LLM code generation with a fellow SE undergraduate.</p>
+        </li>
+        <li class="reveal">
+          <span class="date">2023 to now</span>
+          <h3>BS Software Engineering, UET Taxila</h3>
+          <p>Databases, operating systems, software design and architecture, and their labs.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h2 class="title">Contact</h2>
+      <div class="contact-grid">
+        <div class="reveal">
+          <p class="lead">Have a question or an opportunity? Send a message and I'll reply by email.</p>
+          <ul class="contact-links">
+            <li><a href="mailto:msobanm99@gmail.com">msobanm99@gmail.com</a></li>
+            <li><a href="https://github.com/m-soban-m" target="_blank" rel="noopener">github.com/m-soban-m</a></li>
+            <li><a href="https://www.linkedin.com/in/muhammad-soban-mansoor-a6532627b" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+        <form class="form card reveal" id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name">
+          <small class="error" id="nameErr"></small>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+          <small class="error" id="emailErr"></small>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+          <small class="error" id="messageErr"></small>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Soban. Built with HTML, CSS and JavaScript.</p>
+    <button id="toTop" class="to-top" aria-label="Back to top">Top</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
